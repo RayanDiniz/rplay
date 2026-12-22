@@ -1,0 +1,10 @@
+[
+  {
+    "id": "tv-brasil",
+    "nome": "TV Brasil",
+    "tipo": "link",
+    "url": "https://play.ebc.com.br",
+    "descricao": "TV pública da EBC. A transmissão ao vivo é gratuita no EBC Play, o site oficial da emissora.",
+    "fonte": "https://www.gov.br/pt-br/servicos/acessar-gratuitamente-programas-da-tv-brasil-via-aplicativo-ebc-play"
+  }
+]
